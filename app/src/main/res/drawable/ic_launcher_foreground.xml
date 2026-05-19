@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- PocketRAG launcher mark: a brass "P" centered inside the 72x72 safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!--
+        The "P" is drawn as the union of a vertical stem and a bowl with an inner cut.
+        Coordinates chosen so the visual centre lands at (54,54) inside the safe zone.
+    -->
+    <path
+        android:fillColor="#C9994A"
+        android:fillType="evenOdd"
+        android:pathData="M36,28 L36,80 L46,80 L46,62 L60,62 A17,17 0 0 0 60,28 Z M46,38 L60,38 A7,7 0 0 1 60,52 L46,52 Z" />
+</vector>

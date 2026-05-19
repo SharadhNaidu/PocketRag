@@ -1,0 +1,64 @@
+{
+  "_note1": "KEEP THIS FILE! Check it into a version control system (VCS) like git.",
+  "_note2": "ObjectBox manages crucial IDs for your object model. See docs for details.",
+  "_note3": "If you have VCS merge conflicts, you must resolve them according to ObjectBox docs.",
+  "entities": [
+    {
+      "id": "1:4323506909067167882",
+      "lastPropertyId": "7:1756532028436705088",
+      "name": "TextChunk",
+      "properties": [
+        {
+          "id": "1:3010551954869184574",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:4520095545553327272",
+          "name": "fileName",
+          "type": 9
+        },
+        {
+          "id": "3:325874061071476896",
+          "name": "textContent",
+          "type": 9
+        },
+        {
+          "id": "4:645641035694604672",
+          "name": "vector",
+          "indexId": "1:4616203661444814221",
+          "type": 28,
+          "flags": 8
+        },
+        {
+          "id": "5:6300022997029910107",
+          "name": "timestamp",
+          "type": 6
+        },
+        {
+          "id": "6:7573243239405513921",
+          "name": "pageNumber",
+          "type": 5
+        },
+        {
+          "id": "7:1756532028436705088",
+          "name": "chunkIndex",
+          "type": 5
+        }
+      ],
+      "relations": []
+    }
+  ],
+  "lastEntityId": "1:4323506909067167882",
+  "lastIndexId": "1:4616203661444814221",
+  "lastRelationId": "0:0",
+  "lastSequenceId": "0:0",
+  "modelVersion": 5,
+  "modelVersionParserMinimum": 5,
+  "retiredEntityUids": [],
+  "retiredIndexUids": [],
+  "retiredPropertyUids": [],
+  "retiredRelationUids": [],
+  "version": 1
+}

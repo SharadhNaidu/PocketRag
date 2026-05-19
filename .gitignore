@@ -1,0 +1,30 @@
+# Build outputs
+build/
+*/build/
+.gradle/
+*.apk
+*.apk.idsig
+
+# Local IDE/tooling
+.idea/
+.vscode/
+.kiro/
+*.iml
+
+# Local config — contains absolute SDK path
+local.properties
+
+# Claude / agent state — never commit (may contain tokens or session data)
+.claude/
+
+# Model file cache used by scripts/upload_models.py — multi-GB
+models_cache/
+
+# Generated screenshots from manual QA
+scrn*.png
+pocketrag_*.png
+
+# OS / misc
+.DS_Store
+Thumbs.db
+*.log
