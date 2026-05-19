@@ -125,7 +125,7 @@ fun ConsultTab(
 
             // Current in-flight turn (never re-rendered after IDLE — duplicate fix)
             if (state.chatPhase != ChatPhase.IDLE) {
-                UserMessage(text = state.userQuery)
+                UserMessage(text = state.activeQuery)
                 Spacer(modifier = Modifier.height(20.dp))
                 AssistantInFlight(
                     streamed = state.streamedResponse,

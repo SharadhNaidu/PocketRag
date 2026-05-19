@@ -43,6 +43,9 @@ object MainContract {
 
         // Phase 3: RAG chat state
         val userQuery: String = "",
+        /** The question currently being answered; survives clearing [userQuery] so the
+         *  chat view can keep showing it above the streamed response. */
+        val activeQuery: String = "",
         val streamedResponse: String = "",
         val chatPhase: ChatPhase = ChatPhase.IDLE,
         val citations: List<com.pocketrag.core.ai.pipeline.RetrievalCore.RetrievedChunk> = emptyList(),

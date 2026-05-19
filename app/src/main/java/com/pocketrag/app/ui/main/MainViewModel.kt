@@ -831,8 +831,10 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
                     tokensPerSecond = 0f,
                     firstTokenLatencyMs = 0L,
                     // Clear the input box immediately so the user doesn't see their question
-                    // stuck in the field while the model answers.
+                    // stuck in the field while the model answers. Keep [activeQuery] holding
+                    // the question so the chat view can still render it above the streamed reply.
                     userQuery = "",
+                    activeQuery = query,
                 )
             }
 
@@ -906,11 +908,12 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
                         tokensPerSecond = metrics.tokensPerSecond,
                         firstTokenLatencyMs = metrics.firstTokenLatencyMs,
                         reasoningUsed = false,
+                        activeQuery = "",
                     )
                 }
             } catch (t: Throwable) {
                 if (t is CancellationException) throw t
-                _state.update { it.copy(chatPhase = ChatPhase.IDLE) }
+                _state.update { it.copy(chatPhase = ChatPhase.IDLE, activeQuery = "") }
                 _effects.tryEmit(MainEffect.ShowError(t.message ?: "Failed to generate response."))
             } finally {
                 generationJob = null
@@ -921,10 +924,11 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
     private fun handleStopGeneration() {
         generationJob?.cancel()
         generationJob = null
-        _state.update { 
+        _state.update {
             it.copy(
                 chatPhase = ChatPhase.IDLE,
-                statusMessage = "Generation stopped by user."
+                statusMessage = "Generation stopped by user.",
+                activeQuery = "",
             )
         }
     }
