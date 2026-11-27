@@ -3,6 +3,8 @@
 A fully on-device RAG assistant for Android. Drop in PDFs, .txt, .md, or .docx
 files, ask questions, get answers — without anything leaving your phone.
 
+More about it, and my other work, on [sharadh.blog](https://sharadh.blog/projects/#pocketrag).
+
 No cloud calls. No accounts. No telemetry. The model runs locally on CPU via
 MediaPipe + LiteRT, embeddings are computed with a local TextEmbedder, and
 chunks live in an ObjectBox vector DB on disk.
